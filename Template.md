@@ -1,4 +1,4 @@
-# Mandag
+# Onsdag
 
 **Lokation:**
 
