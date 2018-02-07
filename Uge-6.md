@@ -7,6 +7,7 @@
 
 **Dagsorden:**
 - Opsætning af Github
+- Diskuter casen
 
 **Resume:**
 
