@@ -1,6 +1,6 @@
 # Onsdag
 
-**Lokation:** Mødes klokken 12 efter forelæsningen
+**Lokation:** Mødes klokken 10 efter forelæsningen
 
 **Forberedelse:**
 - Læse metodehåndbogen
