@@ -10,13 +10,15 @@
 - Diskuter casen
 
 **Resume:**
+- Alle var tilstede
 
 # Fredag
 
-**Lokation:**
+**Lokation:** Mødes ved kobbertrappen klokken 12:00
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Vejledermøde
 
 **Resume:**
