@@ -3,13 +3,14 @@
 **Lokation:** Projektlokale i TEK-bygningen
 
 **Forberedelse:**
-- Læs projectcasen
+- Læs projektcasen
 
 **Dagsorden:**
 - Opsætning af Github
 - Diskuter casen
 
 **Resume:**
+- Fik et overblik over casen
 - Alle var tilstede
 
 # Fredag
@@ -22,3 +23,5 @@
 - Vejledermøde
 
 **Resume:**
+- Forventninger til vejleder
+- Overblik over processen og arbejdet
