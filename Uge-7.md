@@ -4,6 +4,7 @@
 
 **Forberedelse:**
 - Læse metodehåndbogen
+- Læse projekthåndbogen
 - Evt. læse om EG Team Online
 
 **Dagsorden:**
