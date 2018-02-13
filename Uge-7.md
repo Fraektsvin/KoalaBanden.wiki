@@ -8,6 +8,7 @@
 - Evt. læse om EG Team Online
 
 **Dagsorden:**
+- Skriv til vejleder
 
 **Resume:**
 
