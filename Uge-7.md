@@ -18,8 +18,8 @@
 - Skriv til vejleder (dagsorden til næste vejledningsmøde)
 
 **Resume:**
-Lektie for i dag var at der skulle læse metodehåndbogen. 
-Der blev diskuteret hvilke ting sagsbehandlingssystem skal indeholde. Heraf bliver specificeret hvilke ting der skal være i det pågældende system via et cirkel diagram.  
+Lektie for i dag var at vi skulle læse metodehåndbogen. 
+Der blev diskuteret hvilke ting sagsbehandlingssystemet skal indeholde. Vi fik et overblik over virksomheden EG Team Online vha Business Model Creator.
 
 # Fredag
 
