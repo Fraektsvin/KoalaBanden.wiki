@@ -1,7 +1,12 @@
 # Onsdag
 
 **Lokation:** Mødes klokken 10 efter forelæsningen
-
+**Deltagende**
+- Viktoria
+- Laura 
+- Thomas 
+- Jonas 
+- Antonio var ikke til stede men var over discord 
 **Forberedelse:**
 - Læse metodehåndbogen
 - Læse projekthåndbogen
@@ -16,13 +21,10 @@ Der blev diskuteret hvilke ting sagsbehandlingssystem skal indeholde: Heraf bliv
 
 # Fredag
 
-**Lokation:** Klokken 10:00 ved bronzetrappen
+**Lokation:**
 
 **Forberedelse:**
-- Tænk over projektbeskrivelsen
 
 **Dagsorden:**
-- Udkast til vejlederaftale
-- Udkast til projektbeskrivelse
 
 **Resume:**
