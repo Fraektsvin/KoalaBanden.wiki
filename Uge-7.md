@@ -16,10 +16,13 @@ Der blev diskuteret hvilke ting sagsbehandlingssystem skal indeholde: Heraf bliv
 
 # Fredag
 
-**Lokation:**
+**Lokation:** Klokken 10:00 ved bronzetrappen
 
 **Forberedelse:**
+- Tænk over projektbeskrivelsen
 
 **Dagsorden:**
+- Udkast til vejlederaftale
+- Udkast til projektbeskrivelse
 
 **Resume:**
