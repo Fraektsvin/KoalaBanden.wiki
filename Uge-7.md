@@ -7,7 +7,7 @@
 - Laura 
 - Thomas 
 - Jonas 
-- Antonio var ikke til stede men var over discord 
+- Antonio var ikke til stede, men var over discord 
 
 **Forberedelse:**
 - Læse metodehåndbogen
