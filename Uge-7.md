@@ -2,7 +2,7 @@
 
 **Lokation:** Mødes klokken 10 efter forelæsningen
 
-**Deltagende**
+**Deltagende:**
 - Viktoria
 - Laura 
 - Thomas 
