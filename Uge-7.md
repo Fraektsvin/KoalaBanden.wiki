@@ -11,7 +11,8 @@
 - Skriv til vejleder
 
 **Resume:**
-adsaas
+Lektie for i dag var at der skulle læse metodehåndbogen. 
+Der blev diskuteret hvilke ting sagsbehandlingssystem skal indeholde: Heraf bliver specificeret hvilke ting der skal være i det pågældende system via et cirkel diagram.  
 
 # Fredag
 
