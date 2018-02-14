@@ -15,7 +15,7 @@
 - Evt. læse om EG Team Online
 
 **Dagsorden:**
-- Skriv til vejleder
+- Skriv til vejleder (dagsorden til næste vejledningsmøde)
 
 **Resume:**
 Lektie for i dag var at der skulle læse metodehåndbogen. 
