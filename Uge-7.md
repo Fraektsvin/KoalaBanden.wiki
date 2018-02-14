@@ -1,6 +1,7 @@
 # Onsdag
 
 **Lokation:** Mødes klokken 10 efter forelæsningen
+
 **Deltagende**
 - Viktoria
 - Laura 
