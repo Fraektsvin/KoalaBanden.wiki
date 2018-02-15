@@ -21,7 +21,7 @@
 Lektie for i dag var at vi skulle læse metodehåndbogen. 
 Der blev diskuteret hvilke ting sagsbehandlingssystemet skal indeholde. Vi fik et overblik over virksomheden EG Team Online vha Business Model Creator.
 
-# Fredag
+# Torsdag
 
 **Lokation:** Klokken 10:00 ved bronzetrappen
 
