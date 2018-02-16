@@ -5,6 +5,9 @@
 **Forberedelse:**
 - Læs projektcasen
 
+**Deltagende:**
+- 
+
 **Dagsorden:**
 - Opsætning af Github
 - Diskuter casen
