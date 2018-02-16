@@ -25,6 +25,14 @@
 
 **Lokation:** Mødes ved kobbertrappen klokken 12:00
 
+**Deltagende:**
+- Viktoria
+- Laura
+- Thomas
+- Jonas
+- Alex
+- Antonio
+
 **Forberedelse:**
 
 **Dagsorden:**
