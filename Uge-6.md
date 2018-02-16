@@ -6,7 +6,12 @@
 - Læs projektcasen
 
 **Deltagende:**
-- 
+- Viktoria
+- Laura
+- Thomas
+- Jonas
+- Alex
+- Antonio er syg
 
 **Dagsorden:**
 - Opsætning af Github
